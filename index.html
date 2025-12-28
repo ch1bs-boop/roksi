@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>Для сладкой жопки карамельки</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f0f14;
+      color: #f2f2f2;
+      line-height: 1.6;
+    }
+    section {
+      min-height: 100vh;
+      padding: 60px 20px;
+      box-sizing: border-box;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      max-width: 700px;
+      margin: auto;
+    }
+    h1, h2 {
+      margin-bottom: 20px;
+    }
+    p {
+      font-size: 18px;
+      margin-bottom: 16px;
+    }
+    .hint {
+      opacity: 0.7;
+      font-size: 15px;
+    }
+    button {
+      margin-top: 30px;
+      padding: 14px 28px;
+      font-size: 16px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      background: #ff5c8a;
+      color: white;
+    }
+    button:hover {
+      background: #ff3b73;
+    }
+    .hidden {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+<section>
+  <h1>Привет, Жопич</h1>
+  <p>
+    Если ты читаешь это, значит я круто и запилил для тебя целый сайт, чтобы сказать, что я очень сильно тебя люблю.
+  </p>
+  <p class="hint">
+    Да, это сайт. Нет, я не программист. Но ради тебя — почти.
+  </p>
+</section>
+
+<section>
+  <h2>Немного фактов</h2>
+  <p>
+    1. Ты удивительно красивая.Даже если ты постоянно бубнишь, что что-то не так с тобой, для меня ты все равно самая лучшая и самая прекрасня.
+  </p>
+  <p>
+    2. Ты единственный человек, с которым я хочу прожить до момента, когда пиво уже будет вытекать сразу, после того как ты его выпьешь(ну ладно, Веня тоже).
+  </p>
+  <p>
+    3. Я улыбаюсь чаще, чем планировал. Кажется это твоё влияние. Но это только кажется хихи
+  </p>
+</section>
+
+<section>
+  <h2>Маленькое признание</h2>
+  <p>
+    Мне нравится, как ты смеёшься. Особенно когда звук такой, словно рядом где-то заводится жигули
+  </p>
+  <p>
+    Как ты смотришь.
+  </p>
+  <p>
+    И как каким-то образом делаешь обычные моменты важными.
+  </p>
+  <p class="hint">
+    Если ты дошла до этого места, у меня есть ещё кое-что.
+  </p>
+
+  <button onclick="showFinal()">Нажать осторожно</button>
+</section>
+
+<section id="final" class="hidden">
+  <h2>Финал</h2>
+  <p>
+    Солнышко, я очень рад, что ты есть в моей жизни.
+  </p>
+  <p>
+    С тобой всё ощущается правильнее, теплее и честнее.
+  </p>
+  <p>
+    И да. Я тебя люблю.
+  </p>
+  <p class="hint">
+    Даже если ради этого пришлось делать сайт.
+  </p>
+</section>
+
+<script>
+  function showFinal() {
+    document.getElementById("final").classList.remove("hidden");
+    window.scrollTo({
+      top: document.body.scrollHeight,
+      behavior: "smooth"
+    });
+  }
+</script>
+
+</body>
+</html>
